@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-11-28T12:58:01.637182+00:00",
+  "updated_at": "2026-11-28T20:48:59.673935+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Nepal grants one-year extension to MCC projects",
+      "blurb": "The decision gives the US-funded infrastructure projects more time to overcome delays caused by funding suspension, procurement hurdles and natural disasters.",
+      "url": "https://kathmandupost.com/politics/2026/11/28/nepal-grants-one-year-extension-to-mcc-projects"
+    },
     {
       "tag": "access",
       "date": "",
@@ -23,20 +30,6 @@
       "title": "Bhotekoshi flood victims may get up to Rs800,000 for new homes",
       "blurb": "The government plans to provide one-time housing grants based on geographical regions, while families who lost their land will be included in an integrated housing programme.",
       "url": "https://kathmandupost.com/national/2026/11/27/bhotekoshi-flood-victims-may-get-up-to-rs800-000-for-new-homes"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Residents threaten to shut Mahakali bridge over delay in rebuilding suspension bridge",
-      "blurb": "The bridge linking Dodhara Chandani to the rest of Kanchanpur was severed by floods two months ago, disrupting daily life and hitting local businesses.",
-      "url": "https://kathmandupost.com/national/2026/11/27/residents-threaten-to-shut-mahakali-bridge-over-delay-in-rebuilding-suspension-bridge"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Where the August floods began",
-      "blurb": "A massive ice and rock avalanche from Langtang Lirung plunged into the Lhende river on August 26, triggering devastating floods that swept through Rasuwa, Nuwakot and Dhading.",
-      "url": "https://kathmandupost.com/visual-stories/2026/11/27/photos-where-the-august-floods-began"
     }
   ]
 }

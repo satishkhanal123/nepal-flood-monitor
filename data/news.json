@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-11-29T09:50:04.879631+00:00",
+  "updated_at": "2026-11-29T18:29:54.099514+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Despite floods, Nepal exported electricity worth Rs20.48 billion in four months",
+      "blurb": "Damage to hydropower plants and delays in renewing export approvals disrupted sales to India and Bangladesh during the monsoon.",
+      "url": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Tamakoshi V hydropower project reaches 30 percent completion",
+      "blurb": "Construction has accelerated after a 10-month halt over forest land clearance, but a dispute over whether the main tunnel needs concrete lining could delay power generation until 2030.",
+      "url": "https://kathmandupost.com/national/2026/11/29/tamakoshi-v-hydropower-project-reaches-30-percent-completion"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Pontoon bridge installed across Trishuli river at Furke Khola",
+      "blurb": "Brought from Bardiya after lying unused for nearly 13 years, the bridge is expected to open Tuesday.",
+      "url": "https://kathmandupost.com/national/2026/11/29/pontoon-bridge-installed-across-trishuli-river-at-furke-khola"
+    },
     {
       "tag": "access",
       "date": "",
@@ -37,13 +58,6 @@
       "title": "Election Commission begins review of polling stations ahead of local elections",
       "blurb": "The review will assess voter numbers, accessibility, infrastructure and security, with alternative locations to be identified for polling stations damaged or rendered unusable by disasters.",
       "url": "https://kathmandupost.com/national/2026/11/28/election-commission-begins-review-of-polling-stations-ahead-of-local-elections"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Chitwan’s rhinos escape poachers but face other deadly threats",
-      "blurb": "The park has recorded no poaching for more than three years, but 64 rhinos have died from other causes, including electrocution and encounters with security personnel.",
-      "url": "https://kathmandupost.com/national/2026/11/28/chitwan-s-rhinos-escape-poachers-but-face-other-deadly-threats"
     }
   ]
 }

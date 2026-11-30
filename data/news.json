@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-11-30T00:41:08.477324+00:00",
+  "updated_at": "2026-11-30T09:01:37.485061+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Britain’s ambassador on festivals, floods and foreign investment",
+      "blurb": "Rob Fenn argues Nepal’s biggest misconception is that it cannot create jobs, and says an investment-led revival is closer than most think.",
+      "url": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Burn care cannot be built on promises alone",
+      "blurb": "Nepalis need healthcare systems that can deliver on their right to free basic and emergency care.",
+      "url": "https://kathmandupost.com/editorial/2026/11/30/burn-care-cannot-be-built-on-promises-alone"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -37,27 +51,6 @@
       "title": "Narayangadh-Mugling road to close for five hours daily from today",
       "blurb": "Traffic will be halted between 11 am and 4 pm to allow workers to clear a landslide at Tuinkhola, a recurring trouble spot on the highway.",
       "url": "https://kathmandupost.com/national/2026/11/29/narayangadh-mugling-road-to-close-for-five-hours-daily-from-today"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
-      "blurb": "A journey to the northern face of the mountain offers a closer look at the possible origin of the disaster and raises questions about Nepal’s disaster preparedness and response.",
-      "url": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Nepal grants one-year extension to MCC projects",
-      "blurb": "The decision gives the US-funded infrastructure projects more time to overcome delays caused by funding suspension, procurement hurdles and natural disasters.",
-      "url": "https://kathmandupost.com/politics/2026/11/28/nepal-grants-one-year-extension-to-mcc-projects"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Election Commission begins review of polling stations ahead of local elections",
-      "blurb": "The review will assess voter numbers, accessibility, infrastructure and security, with alternative locations to be identified for polling stations damaged or rendered unusable by disasters.",
-      "url": "https://kathmandupost.com/national/2026/11/28/election-commission-begins-review-of-polling-stations-ahead-of-local-elections"
     }
   ]
 }

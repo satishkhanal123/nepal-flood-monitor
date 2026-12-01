@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-11-30T22:31:25.197483+00:00",
+  "updated_at": "2026-12-01T11:12:38.610923+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Three years after contract, Narayani bridge is just 3 percent complete",
+      "blurb": "The Rs1.69 billion project linking Narayangadh and Gaidakot has six months left before its deadline, with delayed design approval and construction setbacks slowing progress.",
+      "url": "https://kathmandupost.com/national/2026/12/01/three-years-after-contract-narayani-bridge-is-just-3-percent-complete"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -30,34 +37,6 @@
       "title": "Former Nepal Telecom chief Paudel faces fresh corruption charges",
       "blurb": "The anti-graft body has accused Sunil Paudel and six others of manipulating an optical fibre contract process and receiving Rs10 million in bribes.",
       "url": "https://kathmandupost.com/national/2026/11/30/former-nepal-telecom-chief-faces-fresh-corruption-charges"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Britain’s ambassador on festivals, floods and foreign investment",
-      "blurb": "Rob Fenn argues Nepal’s biggest misconception is that it cannot create jobs, and says an investment-led revival is closer than most think.",
-      "url": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Burn care cannot be built on promises alone",
-      "blurb": "Nepalis need healthcare systems that can deliver on their right to free basic and emergency care.",
-      "url": "https://kathmandupost.com/editorial/2026/11/30/burn-care-cannot-be-built-on-promises-alone"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Despite floods, Nepal exported electricity worth Rs20.48 billion in four months",
-      "blurb": "Damage to hydropower plants and delays in renewing export approvals disrupted sales to India and Bangladesh during the monsoon.",
-      "url": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Tamakoshi V hydropower project reaches 30 percent completion",
-      "blurb": "Construction has accelerated after a 10-month halt over forest land clearance, but a dispute over whether the main tunnel needs concrete lining could delay power generation until 2030.",
-      "url": "https://kathmandupost.com/national/2026/11/29/tamakoshi-v-hydropower-project-reaches-30-percent-completion"
     }
   ]
 }

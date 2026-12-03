@@ -1,28 +1,28 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-02T09:02:18.437630+00:00",
+  "updated_at": "2026-12-03T11:33:25.348411+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families",
+      "blurb": "DNA tests have matched 195 recovered bodies with relatives, and officials have begun coordinating the return of identified remains.",
+      "url": "https://kathmandupost.com/national/2026/12/03/authorities-begin-process-to-hand-over-13-bhotekoshi-flood-victims-bodies-to-families"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Man killed in tiger attack in Chitwan’s Madi",
+      "blurb": "Residents block a major road with the victim’s body, demanding that authorities capture the tiger.",
+      "url": "https://kathmandupost.com/national/2026/12/03/man-killed-in-tiger-attack-in-chitwan-s-madi"
+    },
     {
       "tag": "sitrep",
       "date": "",
       "title": "Congress wants Prime Minister Shah summoned to parliamentary committee over Sapkota case",
       "blurb": "The party says questions surrounding Sapkota’s statements, missing mobile phone and the investigation warrant the prime minister’s appearance before the State Affairs Committee.",
       "url": "https://kathmandupost.com/politics/2026/12/02/congress-wants-prime-minister-shah-summoned-to-parliamentary-committee-over-sapkota-case"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Children in three flood-hit districts to get measles shots",
-      "blurb": "Over 300 cases have been reported in Nepal since January.",
-      "url": "https://kathmandupost.com/health/2026/12/02/children-in-three-flood-hit-districts-to-get-measles-shots"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Three years after contract, Narayani bridge is just 3 percent complete",
-      "blurb": "The Rs1.69 billion project linking Narayangadh and Gaidakot has six months left before its deadline, with delayed design approval and construction setbacks slowing progress.",
-      "url": "https://kathmandupost.com/national/2026/12/01/three-years-after-contract-narayani-bridge-is-just-3-percent-complete"
     }
   ]
 }

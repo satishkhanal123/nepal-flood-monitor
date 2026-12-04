@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-04T07:24:06.801638+00:00",
+  "updated_at": "2026-12-04T16:14:33.234839+00:00",
   "items": [
+    {
+      "tag": "warning",
+      "date": "",
+      "title": "TEPC overhaul to focus on market intelligence and export promotion",
+      "blurb": "The revamped agency will focus on market research, trade intelligence, and early warnings on international policy changes to help Nepal protect its exports and identify new markets.",
+      "url": "https://kathmandupost.com/money/2026/12/04/tepc-overhaul-to-focus-on-market-intelligence-and-export-promotion"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "DNA matches identify 13 missing Bhotekoshi flood victims",
+      "blurb": "Their families have been asked to come to Kathmandu on Saturday to receive the remains.",
+      "url": "https://kathmandupost.com/national/2026/12/04/dna-matches-identify-13-missing-bhotekoshi-flood-victims"
+    },
     {
       "tag": "people",
       "date": "",
@@ -16,20 +30,6 @@
       "title": "Why Nepal’s economy won’t budge",
       "blurb": "Reserves are comfortable and borrowing is cheap, yet private investment is not coming. The missing ingredient is the rule of law.",
       "url": "https://kathmandupost.com/columns/2026/12/03/why-nepal-s-economy-won-t-budge"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families",
-      "blurb": "DNA tests have matched 195 recovered bodies with relatives, and officials have begun coordinating the return of identified remains.",
-      "url": "https://kathmandupost.com/national/2026/12/03/authorities-begin-process-to-hand-over-13-bhotekoshi-flood-victims-bodies-to-families"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Man killed in tiger attack in Chitwan’s Madi",
-      "blurb": "Residents block a major road with the victim’s body, demanding that authorities capture the tiger.",
-      "url": "https://kathmandupost.com/national/2026/12/03/man-killed-in-tiger-attack-in-chitwan-s-madi"
     }
   ]
 }

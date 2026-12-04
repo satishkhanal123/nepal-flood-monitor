@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-03T11:33:25.348411+00:00",
+  "updated_at": "2026-12-04T07:24:06.801638+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "100 days of flood: Government neither builds homes nor allows organisations to do so",
+      "blurb": "Organisations are willing to rebuild homes for free, but the federal government is asking flood survivors to take loans of up to Rs2.5 million—an option beyond the reach of most, who have lost their land, livelihoods…",
+      "url": "https://kathmandupost.com/national/2026/12/04/100-days-of-flood-government-neither-builds-homes-nor-allows-organisations-to-do-so"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Why Nepal’s economy won’t budge",
+      "blurb": "Reserves are comfortable and borrowing is cheap, yet private investment is not coming. The missing ingredient is the rule of law.",
+      "url": "https://kathmandupost.com/columns/2026/12/03/why-nepal-s-economy-won-t-budge"
+    },
     {
       "tag": "people",
       "date": "",
@@ -16,13 +30,6 @@
       "title": "Man killed in tiger attack in Chitwan’s Madi",
       "blurb": "Residents block a major road with the victim’s body, demanding that authorities capture the tiger.",
       "url": "https://kathmandupost.com/national/2026/12/03/man-killed-in-tiger-attack-in-chitwan-s-madi"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Congress wants Prime Minister Shah summoned to parliamentary committee over Sapkota case",
-      "blurb": "The party says questions surrounding Sapkota’s statements, missing mobile phone and the investigation warrant the prime minister’s appearance before the State Affairs Committee.",
-      "url": "https://kathmandupost.com/politics/2026/12/02/congress-wants-prime-minister-shah-summoned-to-parliamentary-committee-over-sapkota-case"
     }
   ]
 }

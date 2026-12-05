@@ -1,8 +1,36 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-05T04:36:30.546217+00:00",
+  "updated_at": "2026-12-05T13:46:15.024928+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Q&A: Arika Gurung on why National Games gold marks the start of her comeback",
+      "blurb": "The police athlete beat Soni Rai 7-1 in the final, months after missing a medal at the Asian Games in Nagoya.",
+      "url": "https://kathmandupost.com/sports/2026/12/05/q-a-arika-gurung-on-why-national-games-gold-marks-the-start-of-her-comeback"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Rhino found dead near Chitwan National Park post",
+      "blurb": "The animal, estimated to be 20–30 years old, was found near Siswar Post in Bharatpur. Four rhinos, including this one, have been found dead in the current fiscal year.",
+      "url": "https://kathmandupost.com/national/2026/12/05/male-rhino-found-dead-near-chitwan-national-park-post"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+      "blurb": "A US F-15E fighter jet was shot down over Iran ​in April, and one of the crewmen was rescued within ​hours, while special operations forces recovered another days later.",
+      "url": "https://kathmandupost.com/world/2026/12/05/us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Nepse loses ground as trading activity weakens",
+      "blurb": "Hydropower remains the largest contributor to turnover, but declining transactions and weak technical indicators point to continued market caution.",
+      "url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
+    },
     {
       "tag": "warning",
       "date": "",
@@ -16,20 +44,6 @@
       "title": "DNA matches identify 13 missing Bhotekoshi flood victims",
       "blurb": "Their families have been asked to come to Kathmandu on Saturday to receive the remains.",
       "url": "https://kathmandupost.com/national/2026/12/04/dna-matches-identify-13-missing-bhotekoshi-flood-victims"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "100 days of flood: Government neither builds homes nor allows organisations to do so",
-      "blurb": "Organisations are willing to rebuild homes for free, but the federal government is asking flood survivors to take loans of up to Rs2.5 million—an option beyond the reach of most, who have lost their land, livelihoods…",
-      "url": "https://kathmandupost.com/national/2026/12/04/100-days-of-flood-government-neither-builds-homes-nor-allows-organisations-to-do-so"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Why Nepal’s economy won’t budge",
-      "blurb": "Reserves are comfortable and borrowing is cheap, yet private investment is not coming. The missing ingredient is the rule of law.",
-      "url": "https://kathmandupost.com/columns/2026/12/03/why-nepal-s-economy-won-t-budge"
     }
   ]
 }

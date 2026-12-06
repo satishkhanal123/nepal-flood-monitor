@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-06T11:22:30.748922+00:00",
+  "updated_at": "2026-12-06T19:26:59.756587+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "They found their loved ones’ remains. Now families wonder where to perform the last rites",
+      "blurb": "At a burial site in Kathmandu, relatives of August 26 flood victims gathered to receive DNA-identified remains, but months of loss, displacement and uncertainty have left many struggling to decide what to do next.",
+      "url": "https://kathmandupost.com/national/2026/12/06/they-found-their-loved-ones-remains-now-families-wonder-where-to-perform-the-last-rites"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Police detain 62 foreign nationals over suspected illegal stay in Kathmandu Valley",
+      "blurb": "Officers screened around 850 people suspected of being Bangladeshi nationals, detaining those whose documents were missing or appeared potentially forged.",
+      "url": "https://kathmandupost.com/national/2026/12/06/police-detain-62-foreign-nationals-over-suspected-illegal-stay-in-kathmandu-valley"
+    },
     {
       "tag": "people",
       "date": "",
@@ -44,13 +58,6 @@
       "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
       "blurb": "A US F-15E fighter jet was shot down over Iran ​in April, and one of the crewmen was rescued within ​hours, while special operations forces recovered another days later.",
       "url": "https://kathmandupost.com/world/2026/12/05/us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Nepse loses ground as trading activity weakens",
-      "blurb": "Hydropower remains the largest contributor to turnover, but declining transactions and weak technical indicators point to continued market caution.",
-      "url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
     }
   ]
 }

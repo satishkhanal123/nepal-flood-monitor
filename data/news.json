@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-06T02:46:50.247109+00:00",
+  "updated_at": "2026-12-06T11:22:30.748922+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Search for missing MH370 plane resumes, families say",
+      "blurb": "The renewed search comes more than 12 years after the plane vanished over the southern Indian Ocean, with families hoping to finally learn what happened to their loved ones.",
+      "url": "https://kathmandupost.com/world/2026/12/06/search-for-missing-mh370-plane-resumes-families-say"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Chitwan runs out of space to house problem tigers as attacks rise",
+      "blurb": "Five tigers have been captured in Chitwan National Park this fiscal year following attacks on people and livestock. But with all holding facilities full, authorities are struggling to find somewhere to keep them.",
+      "url": "https://kathmandupost.com/national/2026/12/06/chitwan-runs-out-of-space-to-house-problem-tigers-as-attacks-rise"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+      "blurb": "The attack on Barrick Mining’s Reko Diq copper-gold project in Balochistan prompted a military rescue operation that left eight people dead, including three foreign workers, and forced the company to suspend operations.",
+      "url": "https://kathmandupost.com/world/2026/12/06/australian-south-african-nationals-among-eight-killed-in-pakistan-s-barrick-s-gold-mine-attack"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -30,20 +51,6 @@
       "title": "Nepse loses ground as trading activity weakens",
       "blurb": "Hydropower remains the largest contributor to turnover, but declining transactions and weak technical indicators point to continued market caution.",
       "url": "https://kathmandupost.com/money/2026/12/05/nepse-loses-ground-as-trading-activity-weakens"
-    },
-    {
-      "tag": "warning",
-      "date": "",
-      "title": "TEPC overhaul to focus on market intelligence and export promotion",
-      "blurb": "The revamped agency will focus on market research, trade intelligence, and early warnings on international policy changes to help Nepal protect its exports and identify new markets.",
-      "url": "https://kathmandupost.com/money/2026/12/04/tepc-overhaul-to-focus-on-market-intelligence-and-export-promotion"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "DNA matches identify 13 missing Bhotekoshi flood victims",
-      "blurb": "Their families have been asked to come to Kathmandu on Saturday to receive the remains.",
-      "url": "https://kathmandupost.com/national/2026/12/04/dna-matches-identify-13-missing-bhotekoshi-flood-victims"
     }
   ]
 }

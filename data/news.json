@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-07T01:24:44.387832+00:00",
+  "updated_at": "2026-12-07T10:13:49.291340+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Nepal human rights film festival to screen 42 films from 31 countries",
+      "blurb": "The four-day event will feature 12 Nepali films, with climate justice, disasters and human survival as its central theme.",
+      "url": "https://kathmandupost.com/art-culture/2026/12/07/nepal-human-rights-film-festival-to-screen-42-films-from-31-countries"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,34 +37,6 @@
       "title": "Chitwan runs out of space to house problem tigers as attacks rise",
       "blurb": "Five tigers have been captured in Chitwan National Park this fiscal year following attacks on people and livestock. But with all holding facilities full, authorities are struggling to find somewhere to keep them.",
       "url": "https://kathmandupost.com/national/2026/12/06/chitwan-runs-out-of-space-to-house-problem-tigers-as-attacks-rise"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
-      "blurb": "The attack on Barrick Mining’s Reko Diq copper-gold project in Balochistan prompted a military rescue operation that left eight people dead, including three foreign workers, and forced the company to suspend operations.",
-      "url": "https://kathmandupost.com/world/2026/12/06/australian-south-african-nationals-among-eight-killed-in-pakistan-s-barrick-s-gold-mine-attack"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Q&A: Arika Gurung on why National Games gold marks the start of her comeback",
-      "blurb": "The police athlete beat Soni Rai 7-1 in the final, months after missing a medal at the Asian Games in Nagoya.",
-      "url": "https://kathmandupost.com/sports/2026/12/05/q-a-arika-gurung-on-why-national-games-gold-marks-the-start-of-her-comeback"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Rhino found dead near Chitwan National Park post",
-      "blurb": "The animal, estimated to be 20–30 years old, was found near Siswar Post in Bharatpur. Four rhinos, including this one, have been found dead in the current fiscal year.",
-      "url": "https://kathmandupost.com/national/2026/12/05/male-rhino-found-dead-near-chitwan-national-park-post"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-      "blurb": "A US F-15E fighter jet was shot down over Iran ​in April, and one of the crewmen was rescued within ​hours, while special operations forces recovered another days later.",
-      "url": "https://kathmandupost.com/world/2026/12/05/us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says"
     }
   ]
 }

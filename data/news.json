@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-07T10:13:49.291340+00:00",
+  "updated_at": "2026-12-07T23:51:10.578914+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Nepali glaciologist Mohan Bahadur Chand named in ‘Nature’s 10’ list",
+      "blurb": "The scientific journal recognises the researcher for his work in identifying the cause of the devastating August flood in Rasuwa.",
+      "url": "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Shah and Wagle said to differ over location of proposed IIT campus",
+      "blurb": "Prime Minister Shah wants the campus in Janakpur, while Finance Minister Wagle has pitched Gaindakot in Nawalparasi (East), sources say.",
+      "url": "https://kathmandupost.com/national/2026/12/07/shah-and-wagle-said-to-differ-over-location-of-proposed-iit-campus"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Experts urge rethink of infrastructure and settlement planning after Bhotekoshi disaster",
+      "blurb": "Field study findings highlight the need to design bridges and roads for changing river conditions and keep downstream settlements out of high-risk areas.",
+      "url": "https://kathmandupost.com/money/2026/12/07/experts-urge-rethink-of-infrastructure-and-settlement-planning-after-bhotekoshi-disaster"
+    },
     {
       "tag": "sitrep",
       "date": "",
@@ -23,20 +44,6 @@
       "title": "Police detain 62 foreign nationals over suspected illegal stay in Kathmandu Valley",
       "blurb": "Officers screened around 850 people suspected of being Bangladeshi nationals, detaining those whose documents were missing or appeared potentially forged.",
       "url": "https://kathmandupost.com/national/2026/12/06/police-detain-62-foreign-nationals-over-suspected-illegal-stay-in-kathmandu-valley"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Search for missing MH370 plane resumes, families say",
-      "blurb": "The renewed search comes more than 12 years after the plane vanished over the southern Indian Ocean, with families hoping to finally learn what happened to their loved ones.",
-      "url": "https://kathmandupost.com/world/2026/12/06/search-for-missing-mh370-plane-resumes-families-say"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Chitwan runs out of space to house problem tigers as attacks rise",
-      "blurb": "Five tigers have been captured in Chitwan National Park this fiscal year following attacks on people and livestock. But with all holding facilities full, authorities are struggling to find somewhere to keep them.",
-      "url": "https://kathmandupost.com/national/2026/12/06/chitwan-runs-out-of-space-to-house-problem-tigers-as-attacks-rise"
     }
   ]
 }

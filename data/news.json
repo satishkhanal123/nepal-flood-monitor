@@ -1,7 +1,7 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-07T23:51:10.578914+00:00",
+  "updated_at": "2026-12-08T09:46:58.893537+00:00",
   "items": [
     {
       "tag": "sitrep",
@@ -18,6 +18,13 @@
       "url": "https://kathmandupost.com/national/2026/12/07/shah-and-wagle-said-to-differ-over-location-of-proposed-iit-campus"
     },
     {
+      "tag": "warning",
+      "date": "",
+      "title": "Why it is vital to turn El Niño early warnings into a system response",
+      "blurb": "Although El Niño-related risk is systemic, responses have often been organised around episode by episode and sector by sector.",
+      "url": "https://kathmandupost.com/columns/2026/12/07/why-it-is-vital-to-turn-el-nino-early-warnings-into-a-system-response"
+    },
+    {
       "tag": "access",
       "date": "",
       "title": "Experts urge rethink of infrastructure and settlement planning after Bhotekoshi disaster",
@@ -30,20 +37,6 @@
       "title": "Nepal human rights film festival to screen 42 films from 31 countries",
       "blurb": "The four-day event will feature 12 Nepali films, with climate justice, disasters and human survival as its central theme.",
       "url": "https://kathmandupost.com/art-culture/2026/12/07/nepal-human-rights-film-festival-to-screen-42-films-from-31-countries"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "They found their loved ones’ remains. Now families wonder where to perform the last rites",
-      "blurb": "At a burial site in Kathmandu, relatives of August 26 flood victims gathered to receive DNA-identified remains, but months of loss, displacement and uncertainty have left many struggling to decide what to do next.",
-      "url": "https://kathmandupost.com/national/2026/12/06/they-found-their-loved-ones-remains-now-families-wonder-where-to-perform-the-last-rites"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Police detain 62 foreign nationals over suspected illegal stay in Kathmandu Valley",
-      "blurb": "Officers screened around 850 people suspected of being Bangladeshi nationals, detaining those whose documents were missing or appeared potentially forged.",
-      "url": "https://kathmandupost.com/national/2026/12/06/police-detain-62-foreign-nationals-over-suspected-illegal-stay-in-kathmandu-valley"
     }
   ]
 }

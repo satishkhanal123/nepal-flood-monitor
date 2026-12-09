@@ -1,35 +1,21 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-08T21:43:59.207850+00:00",
+  "updated_at": "2026-12-09T21:00:32.232891+00:00",
   "items": [
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Nepali glaciologist Mohan Bahadur Chand named in ‘Nature’s 10’ list",
-      "blurb": "The scientific journal recognises the researcher for his work in identifying the cause of the devastating August flood in Rasuwa.",
-      "url": "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Shah and Wagle said to differ over location of proposed IIT campus",
-      "blurb": "Prime Minister Shah wants the campus in Janakpur, while Finance Minister Wagle has pitched Gaindakot in Nawalparasi (East), sources say.",
-      "url": "https://kathmandupost.com/national/2026/12/07/shah-and-wagle-said-to-differ-over-location-of-proposed-iit-campus"
-    },
-    {
-      "tag": "warning",
-      "date": "",
-      "title": "Why it is vital to turn El Niño early warnings into a system response",
-      "blurb": "Although El Niño-related risk is systemic, responses have often been organised around episode by episode and sector by sector.",
-      "url": "https://kathmandupost.com/columns/2026/12/07/why-it-is-vital-to-turn-el-nino-early-warnings-into-a-system-response"
-    },
     {
       "tag": "access",
       "date": "",
-      "title": "Experts urge rethink of infrastructure and settlement planning after Bhotekoshi disaster",
-      "blurb": "Field study findings highlight the need to design bridges and roads for changing river conditions and keep downstream settlements out of high-risk areas.",
-      "url": "https://kathmandupost.com/money/2026/12/07/experts-urge-rethink-of-infrastructure-and-settlement-planning-after-bhotekoshi-disaster"
+      "title": "Nepal Telecom extends mobile coverage to remote and tourist areas",
+      "blurb": "New 2G and 4G sites in Kaski, Darchula and Dolakha bring connectivity to high-altitude settlements and trekking destinations.",
+      "url": "https://kathmandupost.com/national/2026/12/09/nepal-telecom-extends-mobile-coverage-to-remote-and-tourist-areas"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Rhino found dead in Chitwan died from electrocution",
+      "blurb": "Chitwan National Park authorities have detained one person for questioning. The animal’s horn and hooves were intact.",
+      "url": "https://kathmandupost.com/national/2026/12/09/rhino-found-dead-in-chitwan-died-from-electrocution"
     }
   ]
 }

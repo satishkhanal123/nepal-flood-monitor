@@ -1,8 +1,36 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-11T02:53:48.726482+00:00",
+  "updated_at": "2026-12-11T18:59:25.343400+00:00",
   "items": [
+    {
+      "tag": "warning",
+      "date": "",
+      "title": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
+      "blurb": "Rain forecast for Sunday may bring a few days of relief from worsening air quality.",
+      "url": "https://kathmandupost.com/national/2026/12/11/kathmandu-ranked-fifth-most-polluted-city-in-the-world-on-friday-morning"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Nepal’s procurement laws favour Chinese companies, US envoy told government minister",
+      "blurb": "Washington wants Nepal to revise procurement and telecommunications policies to give US companies a fairer chance to compete with Chinese firms.",
+      "url": "https://kathmandupost.com/national/2026/12/11/nepal-s-procurement-laws-favour-chinese-companies-us-envoy-told-government-minister"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Bailey bridge reopens Trishuli crossing 108 days after floods",
+      "blurb": "The bridge reconnects Dhunge and Trishuli Bazar, restoring road access to communities in Nuwakot, Rasuwa and Dhading.",
+      "url": "https://kathmandupost.com/national/2026/12/11/bailey-bridge-reopens-trishuli-crossing-108-days-after-floods"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "IMF approves $105 million emergency financing for Nepal after floods",
+      "blurb": "The funds will provide direct budget support for relief and reconstruction following the August 26 disaster, which damaged critical infrastructure and disrupted economic activity.",
+      "url": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods"
+    },
     {
       "tag": "access",
       "date": "",
@@ -16,27 +44,6 @@
       "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
       "blurb": "The 52-year-old from Gujarat had been staying at Nilkantha Secondary School’s hostel in Rasuwa’s Uttargaya Rural Municipality under the pretext of offering yoga lessons.",
       "url": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Five groups show interest in Nijgadh airport, three in Upper Arun hydropower project",
-      "blurb": "Proposals for the airport include a $3.2 billion investment plan, while Upper Arun is being advanced under a public-private partnership model with an estimated cost of Rs229 billion.",
-      "url": "https://kathmandupost.com/money/2026/12/10/five-groups-show-interest-in-nijgadh-airport-three-in-upper-arun-hydropower-project"
-    },
-    {
-      "tag": "warning",
-      "date": "",
-      "title": "Nepal calls for climate-resilient water infrastructure at UN conference",
-      "blurb": "Energy Minister Biraj Bhakta Shrestha warns that glacial retreat, drying springs and extreme weather are worsening water insecurity, while seeking UAE investment in hydropower and solar energy.",
-      "url": "https://kathmandupost.com/national/2026/12/10/nepal-calls-for-climate-resilient-water-infrastructure-at-un-conference"
-    },
-    {
-      "tag": "warning",
-      "date": "",
-      "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
-      "blurb": "Heavy monsoon rains have prompted flood and landslide warnings, controlled water releases from reservoirs and the postponement of key school exams.",
-      "url": "https://kathmandupost.com/world/2026/12/10/cyclone-kaani-affects-23-000-sri-lankans-with-over-2-400-evacuated"
     }
   ]
 }

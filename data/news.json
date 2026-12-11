@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-10T09:33:32.784097+00:00",
+  "updated_at": "2026-12-11T02:53:48.726482+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Nepal pushes to reopen Tatopani border, but China remains noncommittal",
+      "blurb": "Kathmandu has stepped up diplomatic efforts to resume trade through the crossing after floods disrupted the Kerung route.",
+      "url": "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
+      "blurb": "The 52-year-old from Gujarat had been staying at Nilkantha Secondary School’s hostel in Rasuwa’s Uttargaya Rural Municipality under the pretext of offering yoga lessons.",
+      "url": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls"
+    },
     {
       "tag": "access",
       "date": "",
@@ -23,20 +37,6 @@
       "title": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
       "blurb": "Heavy monsoon rains have prompted flood and landslide warnings, controlled water releases from reservoirs and the postponement of key school exams.",
       "url": "https://kathmandupost.com/world/2026/12/10/cyclone-kaani-affects-23-000-sri-lankans-with-over-2-400-evacuated"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Nepal Telecom extends mobile coverage to remote and tourist areas",
-      "blurb": "New 2G and 4G sites in Kaski, Darchula and Dolakha bring connectivity to high-altitude settlements and trekking destinations.",
-      "url": "https://kathmandupost.com/national/2026/12/09/nepal-telecom-extends-mobile-coverage-to-remote-and-tourist-areas"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Rhino found dead in Chitwan died from electrocution",
-      "blurb": "Chitwan National Park authorities have detained one person for questioning. The animal’s horn and hooves were intact.",
-      "url": "https://kathmandupost.com/national/2026/12/09/rhino-found-dead-in-chitwan-died-from-electrocution"
     }
   ]
 }

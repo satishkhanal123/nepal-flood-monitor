@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-11T18:59:25.343400+00:00",
+  "updated_at": "2026-12-12T10:03:48.984651+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Nepse slips below 2,600 as turnover drops and selling pressure persists",
+      "blurb": "Hydropower stocks dominate trading activity, while finance and microfinance counters attract buying interest; analysts say weak turnover is holding back a sustained recovery.",
+      "url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
+    },
     {
       "tag": "warning",
       "date": "",
@@ -30,20 +37,6 @@
       "title": "IMF approves $105 million emergency financing for Nepal after floods",
       "blurb": "The funds will provide direct budget support for relief and reconstruction following the August 26 disaster, which damaged critical infrastructure and disrupted economic activity.",
       "url": "https://kathmandupost.com/money/2026/12/11/imf-approves-105-million-emergency-financing-for-nepal-after-floods"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Nepal pushes to reopen Tatopani border, but China remains noncommittal",
-      "blurb": "Kathmandu has stepped up diplomatic efforts to resume trade through the crossing after floods disrupted the Kerung route.",
-      "url": "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
-      "blurb": "The 52-year-old from Gujarat had been staying at Nilkantha Secondary School’s hostel in Rasuwa’s Uttargaya Rural Municipality under the pretext of offering yoga lessons.",
-      "url": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls"
     }
   ]
 }

@@ -1,21 +1,21 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-13T01:59:46.763716+00:00",
+  "updated_at": "2026-12-13T15:51:32.892484+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "If you’re a woman in danger in Nepal, don’t dial 100—hit record",
+      "blurb": "Eight years after Nirmala Panta, Nepal’s emergency helpline still treats missing women as a paperwork problem rather than a race against time.",
+      "url": "https://kathmandupost.com/columns/2026/12/13/if-you-re-a-woman-in-danger-in-nepal-don-t-dial-100-hit-record"
+    },
     {
       "tag": "ops",
       "date": "",
       "title": "Nepse slips below 2,600 as turnover drops and selling pressure persists",
       "blurb": "Hydropower stocks dominate trading activity, while finance and microfinance counters attract buying interest; analysts say weak turnover is holding back a sustained recovery.",
       "url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
-    },
-    {
-      "tag": "warning",
-      "date": "",
-      "title": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
-      "blurb": "Rain forecast for Sunday may bring a few days of relief from worsening air quality.",
-      "url": "https://kathmandupost.com/national/2026/12/11/kathmandu-ranked-fifth-most-polluted-city-in-the-world-on-friday-morning"
     }
   ]
 }

@@ -1,8 +1,36 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-13T15:51:32.892484+00:00",
+  "updated_at": "2026-12-14T06:03:56.357139+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+      "blurb": "The disruption to the airline’s reservation system stranded passengers at major airports during the busy year-end travel period, with Delhi and Mumbai among the worst affected.",
+      "url": "https://kathmandupost.com/world/2026/12/14/india-s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "blurb": "The 5.8-magnitude quake damaged or destroyed more than 6,300 houses in Gansu, while snowfall, freezing temperatures and blocked roads hampered rescue and relief efforts.",
+      "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Some of Nepal’s biggest and most expensive stocks may miss out on Nepse Plus benchmark",
+      "blurb": "Low public shareholding and weak trading liquidity could keep major listed companies, including Nepal Telecom, Unilever Nepal and Bottlers Nepal, out of the proposed benchmark.",
+      "url": "https://kathmandupost.com/money/2026/12/14/some-of-nepal-s-biggest-and-most-expensive-stocks-may-miss-out-on-nepse-plus-benchmark"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
+      "blurb": "Dipendra Singh Airee returns to Nepal’s side after missing five matches through injury, while Canada make two changes to their team.",
+      "url": "https://kathmandupost.com/cricket/2026/12/14/canada-elect-to-bat-against-nepal-in-world-cup-qualifier-play-off"
+    },
     {
       "tag": "people",
       "date": "",
@@ -11,11 +39,11 @@
       "url": "https://kathmandupost.com/columns/2026/12/13/if-you-re-a-woman-in-danger-in-nepal-don-t-dial-100-hit-record"
     },
     {
-      "tag": "ops",
+      "tag": "access",
       "date": "",
-      "title": "Nepse slips below 2,600 as turnover drops and selling pressure persists",
-      "blurb": "Hydropower stocks dominate trading activity, while finance and microfinance counters attract buying interest; analysts say weak turnover is holding back a sustained recovery.",
-      "url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists"
+      "title": "Airlines told to provide meals for delays of two hours or more",
+      "blurb": "Nepal’s civil aviation regulator also directs domestic carriers to offer full refunds or alternative flights at no extra cost for cancellations, and improve assistance to stranded passengers.",
+      "url": "https://kathmandupost.com/money/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations"
     }
   ]
 }

@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-15T01:37:17.044280+00:00",
+  "updated_at": "2026-12-15T20:53:44.791903+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Meet Chitwan’s ‘Viral Miss’, whose dance video with students went global",
+      "blurb": "Seema Adhikari is thrilled by the attention her dance video has received but says she feels nervous seeing such huge numbers.",
+      "url": "https://kathmandupost.com/art-culture/2026/12/15/meet-chitwan-s-viral-miss-whose-dance-video-with-students-went-global"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+      "blurb": "Rescue teams have yet to reach the miners or establish contact with them, as debris, toxic gases and damaged ventilation slow efforts at the West Bengal mine.",
+      "url": "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
+      "blurb": "Rescuers have advanced 1,190 metres into the mine but have yet to make contact with the trapped miners, 36 hours after an explosion killed one person.",
+      "url": "https://kathmandupost.com/world/2026/12/15/rescue-teams-struggle-to-reach-50-workers-trapped-in-indian-coal-mine"
+    },
     {
       "tag": "people",
       "date": "",
@@ -23,34 +44,6 @@
       "title": "Why Nepal cannot afford to miss out on AI data centres",
       "blurb": "With its immense hydropower potential, Nepal has an opportunity to become a regional hub for AI infrastructure and build an entirely new export industry.",
       "url": "https://kathmandupost.com/columns/2026/12/14/why-nepal-cannot-afford-to-miss-out-on-ai-data-centres"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
-      "blurb": "The disruption to the airline’s reservation system stranded passengers at major airports during the busy year-end travel period, with Delhi and Mumbai among the worst affected.",
-      "url": "https://kathmandupost.com/world/2026/12/14/india-s-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Some of Nepal’s biggest and most expensive stocks may miss out on Nepse Plus benchmark",
-      "blurb": "Low public shareholding and weak trading liquidity could keep major listed companies, including Nepal Telecom, Unilever Nepal and Bottlers Nepal, out of the proposed benchmark.",
-      "url": "https://kathmandupost.com/money/2026/12/14/some-of-nepal-s-biggest-and-most-expensive-stocks-may-miss-out-on-nepse-plus-benchmark"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-      "blurb": "The 5.8-magnitude quake damaged or destroyed more than 6,300 houses in Gansu, while snowfall, freezing temperatures and blocked roads hampered rescue and relief efforts.",
-      "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
-      "blurb": "Dipendra Singh Airee returns to Nepal’s side after missing five matches through injury, while Canada make two changes to their team.",
-      "url": "https://kathmandupost.com/cricket/2026/12/14/canada-elect-to-bat-against-nepal-in-world-cup-qualifier-play-off"
     }
   ]
 }

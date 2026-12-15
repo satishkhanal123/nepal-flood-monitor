@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-14T06:03:56.357139+00:00",
+  "updated_at": "2026-12-15T01:37:17.044280+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Three months after Bhotekoshi floods, families face a winter in makeshift shelters",
+      "blurb": "Pregnant women, new mothers, children, and elderly people are among those enduring harsh conditions in temporary shelters as thousands await permanent homes.",
+      "url": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
+      "blurb": "India has a history of mining accidents, which are often attributed to inadequate safety measures, insufficient worker training, outdated equipment and gaps in the enforcement of safety regulations.",
+      "url": "https://kathmandupost.com/world/2026/12/14/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Why Nepal cannot afford to miss out on AI data centres",
+      "blurb": "With its immense hydropower potential, Nepal has an opportunity to become a regional hub for AI infrastructure and build an entirely new export industry.",
+      "url": "https://kathmandupost.com/columns/2026/12/14/why-nepal-cannot-afford-to-miss-out-on-ai-data-centres"
+    },
     {
       "tag": "access",
       "date": "",
@@ -13,16 +34,16 @@
     {
       "tag": "access",
       "date": "",
-      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-      "blurb": "The 5.8-magnitude quake damaged or destroyed more than 6,300 houses in Gansu, while snowfall, freezing temperatures and blocked roads hampered rescue and relief efforts.",
-      "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens"
+      "title": "Some of Nepal’s biggest and most expensive stocks may miss out on Nepse Plus benchmark",
+      "blurb": "Low public shareholding and weak trading liquidity could keep major listed companies, including Nepal Telecom, Unilever Nepal and Bottlers Nepal, out of the proposed benchmark.",
+      "url": "https://kathmandupost.com/money/2026/12/14/some-of-nepal-s-biggest-and-most-expensive-stocks-may-miss-out-on-nepse-plus-benchmark"
     },
     {
       "tag": "access",
       "date": "",
-      "title": "Some of Nepal’s biggest and most expensive stocks may miss out on Nepse Plus benchmark",
-      "blurb": "Low public shareholding and weak trading liquidity could keep major listed companies, including Nepal Telecom, Unilever Nepal and Bottlers Nepal, out of the proposed benchmark.",
-      "url": "https://kathmandupost.com/money/2026/12/14/some-of-nepal-s-biggest-and-most-expensive-stocks-may-miss-out-on-nepse-plus-benchmark"
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "blurb": "The 5.8-magnitude quake damaged or destroyed more than 6,300 houses in Gansu, while snowfall, freezing temperatures and blocked roads hampered rescue and relief efforts.",
+      "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens"
     },
     {
       "tag": "sitrep",
@@ -30,20 +51,6 @@
       "title": "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
       "blurb": "Dipendra Singh Airee returns to Nepal’s side after missing five matches through injury, while Canada make two changes to their team.",
       "url": "https://kathmandupost.com/cricket/2026/12/14/canada-elect-to-bat-against-nepal-in-world-cup-qualifier-play-off"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "If you’re a woman in danger in Nepal, don’t dial 100—hit record",
-      "blurb": "Eight years after Nirmala Panta, Nepal’s emergency helpline still treats missing women as a paperwork problem rather than a race against time.",
-      "url": "https://kathmandupost.com/columns/2026/12/13/if-you-re-a-woman-in-danger-in-nepal-don-t-dial-100-hit-record"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Airlines told to provide meals for delays of two hours or more",
-      "blurb": "Nepal’s civil aviation regulator also directs domestic carriers to offer full refunds or alternative flights at no extra cost for cancellations, and improve assistance to stranded passengers.",
-      "url": "https://kathmandupost.com/money/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations"
     }
   ]
 }

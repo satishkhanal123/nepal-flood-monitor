@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-16T09:25:09.716195+00:00",
+  "updated_at": "2026-12-16T19:34:22.461975+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Flood takes husband, accident takes away mother’s livelihood",
+      "blurb": "With her husband missing in Bhotekoshi flood and a leg injury keeping her from work, Dropati Kumari Sada struggles to feed her three children, pay rent and send them to school.",
+      "url": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "More water, greater risks: Climate change threatens Nepal’s water security",
+      "blurb": "A new study warns that intensifying floods, changing river flows and rising sediment loads will put growing pressure on communities, hydropower plants and infrastructure across the country.",
+      "url": "https://kathmandupost.com/national/2026/12/16/more-water-greater-risks-climate-change-threatens-nepal-s-water-security"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
+      "blurb": "The changes allow hotels currently operating inside protected areas to secure fresh contracts, while opening buffer-zone land for tourism businesses.",
+      "url": "https://kathmandupost.com/money/2026/12/16/new-ordinance-offers-no-route-to-reopening-chitwan-s-former-jungle-hotels"
+    },
     {
       "tag": "people",
       "date": "",
@@ -23,13 +44,6 @@
       "title": "Meet Chitwan’s ‘Viral Miss’, whose dance video with students went global",
       "blurb": "Seema Adhikari is thrilled by the attention her dance video has received but says she feels nervous seeing such huge numbers.",
       "url": "https://kathmandupost.com/art-culture/2026/12/15/meet-chitwan-s-viral-miss-whose-dance-video-with-students-went-global"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
-      "blurb": "Rescue teams have yet to reach the miners or establish contact with them, as debris, toxic gases and damaged ventilation slow efforts at the West Bengal mine.",
-      "url": "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast"
     }
   ]
 }

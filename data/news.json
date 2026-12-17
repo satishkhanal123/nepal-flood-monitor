@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-17T01:04:42.693338+00:00",
+  "updated_at": "2026-12-17T07:17:00.565500+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Tatopani border crossing remains shut despite scheduled reopening",
+      "blurb": "The failure to reopen the crossing as announced has frustrated border residents and traders, raising questions over Nepal-China coordination as the Rasuwagadhi route remains closed.",
+      "url": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening"
+    },
     {
       "tag": "sitrep",
       "date": "",
@@ -30,13 +37,6 @@
       "title": "India coal mine blast death toll rises to 18; hopes of finding survivors fade",
       "blurb": "Toxic gas levels have exceeded 40 times the permissible limit in parts of the mine, while rescuers have covered only half the site. Workers had reportedly warned of gas accumulation hours before the explosion.",
       "url": "https://kathmandupost.com/world/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18-hopes-of-finding-survivors-fade"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "India coal mine blast death toll rises to 8; army joins rescue effort",
-      "blurb": "At least 50 miners remain trapped underground as toxic gases, poor ventilation and debris hamper rescue efforts, with Australian experts also expected to join the operation.",
-      "url": "https://kathmandupost.com/world/2026/12/16/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort"
     }
   ]
 }

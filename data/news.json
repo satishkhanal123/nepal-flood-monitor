@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-18T01:58:31.451250+00:00",
+  "updated_at": "2026-12-18T07:55:28.710873+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Human skeletal remains found at 15 sites during flood cleanup",
+      "blurb": "Workers came across the remains while collecting livestock carcasses from areas hit by Bhotekoshi floods in four districts.",
+      "url": "https://kathmandupost.com/national/2026/12/18/human-skeletal-remains-found-at-15-sites-during-flood-cleanup"
+    },
     {
       "tag": "sitrep",
       "date": "",
@@ -16,20 +23,6 @@
       "title": "Tatopani border crossing remains shut despite scheduled reopening",
       "blurb": "The failure to reopen the crossing as announced has frustrated border residents and traders, raising questions over Nepal-China coordination as the Rasuwagadhi route remains closed.",
       "url": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Flood takes husband, accident takes away mother’s livelihood",
-      "blurb": "With her husband missing in Bhotekoshi flood and a leg injury keeping her from work, Dropati Kumari Sada struggles to feed her three children, pay rent and send them to school.",
-      "url": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "More water, greater risks: Climate change threatens Nepal’s water security",
-      "blurb": "A new study warns that intensifying floods, changing river flows and rising sediment loads will put growing pressure on communities, hydropower plants and infrastructure across the country.",
-      "url": "https://kathmandupost.com/national/2026/12/16/more-water-greater-risks-climate-change-threatens-nepal-s-water-security"
     }
   ]
 }

@@ -1,14 +1,21 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-19T23:42:54.907955+00:00",
+  "updated_at": "2026-12-20T02:24:55.570296+00:00",
   "items": [
     {
       "tag": "ops",
       "date": "",
-      "title": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
-      "blurb": "Rescuers face toxic gases, damaged ventilation and the risk of further explosions as they struggle to reach workers still trapped underground.",
-      "url": "https://kathmandupost.com/world/2026/12/18/death-toll-in-india-coal-mine-blast-rises-to-42-as-rescue-hopes-fade"
+      "title": "House session petitions toppled governments. This one will try to hold the administration to account",
+      "blurb": "Once used to challenge governments and push no-confidence motions, the constitutional provision is now being invoked over issues ranging from price rises to disaster response.",
+      "url": "https://kathmandupost.com/politics/2026/12/20/house-session-petitions-toppled-governments-this-one-will-try-to-hold-the-administration-to-account"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "How Nepal is vulnerable to cognitive warfare",
+      "blurb": "From fake videos in the Gen Z protests to AI clips in the Bhotekoshi floods, manipulated content is straining Nepal’s social fabric.",
+      "url": "https://kathmandupost.com/columns/2026/12/19/how-nepal-is-vulnerable-to-cognitive-warfare"
     }
   ]
 }

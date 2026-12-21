@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-21T07:42:25.624734+00:00",
+  "updated_at": "2026-12-21T17:14:31.780255+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "DNA tests help identify 54 Bhotekoshi victims",
+      "blurb": "Following the August 26 floods, 1,445 samples were collected from bodies recovered along riverbanks in different districts. Blood samples were also collected from 2,111 family members of missing people.",
+      "url": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+      "blurb": "Thailand has long been a transit country for trafficking networks from Myanmar and Bangladesh towards Malaysia, which has traditionally been seen as a safe haven for those ​fleeing Myanmar, particularly the Rohingya.",
+      "url": "https://kathmandupost.com/world/2026/12/21/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Opposition parties agree to bring three motions in Parliament’s special session",
+      "blurb": "The proposed motions will cover ordinances, disaster management, the plight of squatters, and the alleged misuse of state power.",
+      "url": "https://kathmandupost.com/politics/2026/12/21/opposition-parties-agree-to-bring-three-motions-in-parliament-s-special-session"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,41 +51,6 @@
       "title": "Two women found dead in river, girl missing",
       "blurb": "A 17-year-old pregnant woman and her mother-in-law are suspected to have fallen into the Kalanga river while crossing a makeshift bridge in Bajhang. Their three-year-old daughter remains missing.",
       "url": "https://kathmandupost.com/national/2026/12/20/two-women-found-dead-in-river-girl-missing"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Opposition parties meet to set agenda for Parliament session",
-      "blurb": "The five parties are seeking a common position on issues raised in their petition for the session, including ordinances, disaster recovery and corruption.",
-      "url": "https://kathmandupost.com/profiles/2026/12/20/opposition-parties-meet-to-set-agenda-for-parliament-session"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Two women found dead in Bajhang, three-year-old girl still missing",
-      "blurb": "The three went missing while returning from a prenatal check-up on Friday. Police suspect they fell into the Kalanga river while crossing a makeshift bridge.",
-      "url": "https://kathmandupost.com/national/2026/12/20/two-women-found-dead-in-bajhang-three-year-old-girl-still-missing"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Frequent power cuts hit Kathmandu amid grid upgrades",
-      "blurb": "The NEA cites transmission maintenance, underground cable work and rising electricity demand for the interruptions, while flood damage has kept 431MW of hydropower capacity disconnected from the national grid.",
-      "url": "https://kathmandupost.com/money/2026/12/20/frequent-power-cuts-hit-kathmandu-amid-grid-upgrades"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
-      "blurb": "Vehicles will be barred from passing through a section of the highway in Dhading from noon to 4pm daily to allow excavation work along the hillside.",
-      "url": "https://kathmandupost.com/national/2026/12/20/four-hour-daily-traffic-restrictions-on-prithvi-highway-until-december-25"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
-      "blurb": "Rescuers remain unable to reach the sections where around eight miners are believed trapped, as toxic gases and flooding hamper operations and grieving families accuse authorities of negligence.",
-      "url": "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast"
     }
   ]
 }

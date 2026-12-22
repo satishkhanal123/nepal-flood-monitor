@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-22T04:15:04.127955+00:00",
+  "updated_at": "2026-12-22T11:43:36.990356+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Opposition parties agree on joint motion, prepare five separate proposals",
+      "blurb": "The parties plan to raise issues ranging from post-flood reconstruction and border security to government conduct, ordinances and the rising cost of living.",
+      "url": "https://kathmandupost.com/national/2026/12/22/opposition-parties-agree-on-joint-motion-prepare-five-separate-proposals"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Mustard flowers brighten Chitwan as farmers battle crop threats",
+      "blurb": "The district’s fields are awash with yellow, but winter weather and pest infestations could affect production.",
+      "url": "https://kathmandupost.com/visual-stories/2026/12/22/mustard-flowers-brighten-chitwan-as-farmers-battle-crop-threats"
+    },
     {
       "tag": "people",
       "date": "",
@@ -37,20 +51,6 @@
       "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
       "blurb": "Thailand has long been a transit country for trafficking networks from Myanmar and Bangladesh towards Malaysia, which has traditionally been seen as a safe haven for those ​fleeing Myanmar, particularly the Rohingya.",
       "url": "https://kathmandupost.com/world/2026/12/21/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Opposition parties agree to bring three motions in Parliament’s special session",
-      "blurb": "The proposed motions will cover ordinances, disaster management, the plight of squatters, and the alleged misuse of state power.",
-      "url": "https://kathmandupost.com/politics/2026/12/21/opposition-parties-agree-to-bring-three-motions-in-parliament-s-special-session"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "20 students injured as truck hits college bus in Chitwan",
-      "blurb": "The bus was travelling from Lothar to Bhandara when the truck struck it from behind in Piple early Monday.",
-      "url": "https://kathmandupost.com/national/2026/12/21/20-students-injured-as-truck-hits-college-bus-in-chitwan"
     }
   ]
 }

@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-22T11:43:36.990356+00:00",
+  "updated_at": "2026-12-22T18:18:28.640468+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
+      "blurb": "Private land acquisition and use of forest areas also approved for permanent resettlement in Rasuwa and Nuwakot.",
+      "url": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -37,20 +44,6 @@
       "title": "Opposition seeks two-week parliamentary session, RSP wants it shortened",
       "blurb": "The five opposition parties plan to register proposals on ordinances, disaster management and other issues, while the ruling party wants to conclude the session within two to three days.",
       "url": "https://kathmandupost.com/politics/2026/12/22/opposition-seeks-two-week-parliamentary-session-rsp-wants-it-shortened"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "DNA tests help identify 54 Bhotekoshi victims",
-      "blurb": "Following the August 26 floods, 1,445 samples were collected from bodies recovered along riverbanks in different districts. Blood samples were also collected from 2,111 family members of missing people.",
-      "url": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
-      "blurb": "Thailand has long been a transit country for trafficking networks from Myanmar and Bangladesh towards Malaysia, which has traditionally been seen as a safe haven for those ​fleeing Myanmar, particularly the Rohingya.",
-      "url": "https://kathmandupost.com/world/2026/12/21/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring"
     }
   ]
 }

@@ -1,8 +1,22 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-22T23:26:31.443023+00:00",
+  "updated_at": "2026-12-23T03:30:35.019510+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Bhotekoshi flood survivors evicted from temporary shelter in Nuwakot",
+      "blurb": "Police threaten to demolish tents and deny relief and rental assistance unless displaced families leave camps.",
+      "url": "https://kathmandupost.com/national/2026/12/23/bhotekoshi-flood-survivors-evicted-from-temporary-shelter-in-nuwakot"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Billions sit in relief funds as flood survivors endure winter in tents",
+      "blurb": "Nearly four months after the August 26 floods, the prime minister’s disaster relief fund holds Rs18.98 billion, but only Rs1.9 billion has been released through the central disaster management fund.",
+      "url": "https://kathmandupost.com/national/2026/12/23/billions-sit-in-relief-funds-as-flood-survivors-endure-winter-in-tents"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,20 +44,6 @@
       "title": "Families’ patience wears thin as India coal mine rescue enters 10th day",
       "blurb": "Delays in recovering bodies and alleged cuts to compensation have fuelled protests by grieving families, as rescuers struggle with flooding at the mine in West Bengal.",
       "url": "https://kathmandupost.com/world/2026/12/22/families-patience-wears-thin-as-india-coal-mine-rescue-enters-10th-day"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
-      "blurb": "Months of delay, not the lure of relief, have left families in tents beside their ruined homes.",
-      "url": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Opposition seeks two-week parliamentary session, RSP wants it shortened",
-      "blurb": "The five opposition parties plan to register proposals on ordinances, disaster management and other issues, while the ruling party wants to conclude the session within two to three days.",
-      "url": "https://kathmandupost.com/politics/2026/12/22/opposition-seeks-two-week-parliamentary-session-rsp-wants-it-shortened"
     }
   ]
 }

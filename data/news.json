@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-23T03:30:35.019510+00:00",
+  "updated_at": "2026-12-23T10:55:52.837353+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Opposition takes government to task over flood recovery",
+      "blurb": "A joint motion accuses the government of delaying relief and rehabilitation, leaving displaced families without safe housing and failing to expedite the identification of missing people.",
+      "url": "https://kathmandupost.com/national/2026/12/23/opposition-takes-government-to-task-over-flood-recovery"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "India coal mine recovery stalls as flooded tunnels pose fresh challenge",
+      "blurb": "Recovery efforts have been hampered by flooded tunnels and toxic gas, while clashes between police and grieving families have intensified over delays in retrieving the bodies.",
+      "url": "https://kathmandupost.com/world/2026/12/23/india-coal-mine-recovery-stalls-as-flooded-tunnels-pose-fresh-challenge"
+    },
+    {
+      "tag": "access",
+      "date": "",
+      "title": "NEA plans 5.3-km bypass line to restore power from Trishuli projects",
+      "blurb": "The temporary link will reconnect hydropower plants cut off from the national grid after floods destroyed the Trishuli 3B Hub substation.",
+      "url": "https://kathmandupost.com/money/2026/12/23/nea-plans-5-3-km-bypass-line-to-restore-power-from-trishuli-projects"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,20 +51,6 @@
       "title": "Opposition parties agree on joint motion, prepare five separate proposals",
       "blurb": "The parties plan to raise issues ranging from post-flood reconstruction and border security to government conduct, ordinances and the rising cost of living.",
       "url": "https://kathmandupost.com/national/2026/12/22/opposition-parties-agree-on-joint-motion-prepare-five-separate-proposals"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Mustard flowers brighten Chitwan as farmers battle crop threats",
-      "blurb": "The district’s fields are awash with yellow, but winter weather and pest infestations could affect production.",
-      "url": "https://kathmandupost.com/visual-stories/2026/12/22/mustard-flowers-brighten-chitwan-as-farmers-battle-crop-threats"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Families’ patience wears thin as India coal mine rescue enters 10th day",
-      "blurb": "Delays in recovering bodies and alleged cuts to compensation have fuelled protests by grieving families, as rescuers struggle with flooding at the mine in West Bengal.",
-      "url": "https://kathmandupost.com/world/2026/12/22/families-patience-wears-thin-as-india-coal-mine-rescue-enters-10th-day"
     }
   ]
 }

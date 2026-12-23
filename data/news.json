@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-23T10:55:52.837353+00:00",
+  "updated_at": "2026-12-23T17:44:09.657185+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Opposition motion censures government over flood rehabilitation failures",
+      "blurb": "Parties point to unpaid relief and funeral expenses, evictions from temporary shelters, and lack of a long-term resettlement plan.",
+      "url": "https://kathmandupost.com/national/2026/12/23/opposition-motion-censures-government-over-flood-rehabilitation-failures"
+    },
     {
       "tag": "people",
       "date": "",
@@ -44,13 +51,6 @@
       "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
       "blurb": "Private land acquisition and use of forest areas also approved for permanent resettlement in Rasuwa and Nuwakot.",
       "url": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Opposition parties agree on joint motion, prepare five separate proposals",
-      "blurb": "The parties plan to raise issues ranging from post-flood reconstruction and border security to government conduct, ordinances and the rising cost of living.",
-      "url": "https://kathmandupost.com/national/2026/12/22/opposition-parties-agree-on-joint-motion-prepare-five-separate-proposals"
     }
   ]
 }

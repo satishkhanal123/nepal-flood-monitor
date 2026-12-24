@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-24T02:43:12.213557+00:00",
+  "updated_at": "2026-12-24T09:27:17.937167+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
+      "blurb": "Damage to a 7.5-kilometre main pipeline has disrupted supplies to 25,000 to 30,000 people, with some households receiving water only once every seven to ten days.",
+      "url": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply"
+    },
     {
       "tag": "sitrep",
       "date": "",

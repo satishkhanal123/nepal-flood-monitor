@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-25T08:33:33.815488+00:00",
+  "updated_at": "2026-12-25T15:59:05.031069+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "PM Shah visits Hetauda, heads to Chitwan",
+      "blurb": "The prime minister stopped at an Army headquarters in Hetauda for lunch before continuing to Chitwan, where he is expected to attend a military event and inspect Tiger Tops Hotel.",
+      "url": "https://kathmandupost.com/national/2026/12/25/pm-balendra-shah-drives-himself-to-hetauda-on-visit-to-chitwan"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,13 +37,6 @@
       "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
       "blurb": "Damage to a 7.5-kilometre main pipeline has disrupted supplies to 25,000 to 30,000 people, with some households receiving water only once every seven to ten days.",
       "url": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
-      "blurb": "The proposed Rs400 billion project is seen as a strategic investment, but its financing model and cost-sharing arrangements have yet to be worked out.",
-      "url": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods"
     }
   ]
 }

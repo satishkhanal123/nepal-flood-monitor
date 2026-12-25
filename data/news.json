@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-25T01:51:05.239694+00:00",
+  "updated_at": "2026-12-25T08:33:33.815488+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
+      "blurb": "Some had already performed the last rites for relatives missing since the August 26 floods before learning, a month later, that their bodies had been identified in Chitwan.",
+      "url": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification"
+    },
     {
       "tag": "sitrep",
       "date": "",
@@ -30,13 +37,6 @@
       "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
       "blurb": "The proposed Rs400 billion project is seen as a strategic investment, but its financing model and cost-sharing arrangements have yet to be worked out.",
       "url": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Opposition motion censures government over flood rehabilitation failures",
-      "blurb": "Parties point to unpaid relief and funeral expenses, evictions from temporary shelters, and lack of a long-term resettlement plan.",
-      "url": "https://kathmandupost.com/national/2026/12/23/opposition-motion-censures-government-over-flood-rehabilitation-failures"
     }
   ]
 }

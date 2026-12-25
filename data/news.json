@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-24T21:37:04.548774+00:00",
+  "updated_at": "2026-12-25T01:51:05.239694+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
+      "blurb": "The 12-room facility will be built on the premises of Bhimsen Secondary School in Bidur, Nuwakot.",
+      "url": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods"
+    },
     {
       "tag": "people",
       "date": "",
@@ -30,13 +37,6 @@
       "title": "Opposition motion censures government over flood rehabilitation failures",
       "blurb": "Parties point to unpaid relief and funeral expenses, evictions from temporary shelters, and lack of a long-term resettlement plan.",
       "url": "https://kathmandupost.com/national/2026/12/23/opposition-motion-censures-government-over-flood-rehabilitation-failures"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Opposition takes government to task over flood recovery",
-      "blurb": "A joint motion accuses the government of delaying relief and rehabilitation, leaving displaced families without safe housing and failing to expedite the identification of missing people.",
-      "url": "https://kathmandupost.com/national/2026/12/23/opposition-takes-government-to-task-over-flood-recovery"
     }
   ]
 }

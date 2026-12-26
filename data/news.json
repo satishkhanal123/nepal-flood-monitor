@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-26T01:14:56.823326+00:00",
+  "updated_at": "2026-12-26T07:20:52.365600+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Commercial banks emerge as investors shift away from hydropower stocks",
+      "blurb": "Banks accounted for 28.23 percent of total turnover in a three-session week, while microfinance remained the weakest-performing sector despite policy support.",
+      "url": "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -23,20 +30,6 @@
       "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
       "blurb": "The 12-room facility will be built on the premises of Bhimsen Secondary School in Bidur, Nuwakot.",
       "url": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "How Eisenkot is Netanyahu 2.0",
-      "blurb": "A change of government that changes nothing for a family surviving in a flooded tent or does not stop the government’s armed mobs is not a change.",
-      "url": "https://kathmandupost.com/columns/2026/12/24/how-eisenkot-is-netanyahu-2-0"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
-      "blurb": "Damage to a 7.5-kilometre main pipeline has disrupted supplies to 25,000 to 30,000 people, with some households receiving water only once every seven to ten days.",
-      "url": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply"
     }
   ]
 }

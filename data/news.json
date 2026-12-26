@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-26T07:20:52.365600+00:00",
+  "updated_at": "2026-12-26T14:22:18.987094+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "PM Shah, Rabi Lamichhane and senior officials in Chitwan",
+      "blurb": "Balendra Shah is on a private visit, while the RSP chair is meeting voters in the district’s hill settlements. Two cabinet ministers are also visiting Chitwan.",
+      "url": "https://kathmandupost.com/national/2026/12/26/pm-shah-rabi-lamichhane-and-senior-officials-in-chitwan"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -23,13 +30,6 @@
       "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
       "blurb": "Some had already performed the last rites for relatives missing since the August 26 floods before learning, a month later, that their bodies had been identified in Chitwan.",
       "url": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification"
-    },
-    {
-      "tag": "sitrep",
-      "date": "",
-      "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
-      "blurb": "The 12-room facility will be built on the premises of Bhimsen Secondary School in Bidur, Nuwakot.",
-      "url": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods"
     }
   ]
 }

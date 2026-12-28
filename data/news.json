@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-28T12:05:47.224913+00:00",
+  "updated_at": "2026-12-28T22:25:38.338161+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "The top 26 Kathmandu Post stories of 2026",
+      "blurb": "Here are 26 of our stories that readers spent the most time with in 2026, covering subjects ranging from political upheaval and deadly floods to perilous migrations and realpolitik at home and abroad.",
+      "url": "https://kathmandupost.com/national/2026/12/28/the-top-26-kathmandu-post-stories-of-2026"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -23,20 +30,6 @@
       "title": "Cable hazard flagged before, but helicopter strikes it again",
       "blurb": "The helicopter crashed into a circuit-crossing cable amid thick fog while flying equipment to a hydropower project, raising fresh concerns over aviation hazards in Nepal’s remote mountain valleys.",
       "url": "https://kathmandupost.com/national/2026/12/28/cable-hazard-flagged-before-but-helicopter-strikes-it-again"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Bimal Sapkota, who mastered Nepal’s challenging skies, dies in crash",
-      "blurb": "With more than 7,000 flight hours and experience in high-altitude operations, external cargo transport, rescue missions and firefighting, Sapkota was among Nepal’s most experienced aviators.",
-      "url": "https://kathmandupost.com/national/2026/12/27/lamabagar-crash-ends-veteran-helicopter-pilot-bimal-sapkota-s-flying-career"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Simrik Air helicopter was on reconnaissance flight ahead of hydropower cargo operation",
-      "blurb": "The flight was meant to take hydropower project technicians and Simrik Air personnel to a designated site to assess conditions before cargo transportation began.",
-      "url": "https://kathmandupost.com/national/2026/12/27/simrik-air-helicopter-was-on-reconnaissance-flight-ahead-of-hydropower-cargo-operation"
     }
   ]
 }

@@ -1,14 +1,28 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-29T20:37:09.135473+00:00",
+  "updated_at": "2026-12-30T08:40:11.521187+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Chitwan’s hills set to host cross-border New Year ride",
+      "blurb": "Around 250 Royal Enfield enthusiasts from Nepal, India and Bhutan will gather from Thursday for three days of riding, music and community service.",
+      "url": "https://kathmandupost.com/national/2026/12/30/chitwan-s-hills-set-to-host-cross-border-new-year-ride"
+    },
     {
       "tag": "access",
       "date": "",
-      "title": "The top 26 Kathmandu Post stories of 2026",
-      "blurb": "Here are 26 of our stories that readers spent the most time with in 2026, covering subjects ranging from political upheaval and deadly floods to perilous migrations and realpolitik at home and abroad.",
-      "url": "https://kathmandupost.com/national/2026/12/28/the-top-26-kathmandu-post-stories-of-2026"
+      "title": "Heavy snowfall blocks Mid-Hill Highway in Rukum East",
+      "blurb": "Traffic has been halted along the Rukum-Baglung section since Monday night, leaving vehicles and passengers stranded on both sides of the road.",
+      "url": "https://kathmandupost.com/province-no-5/2026/12/30/heavy-snowfall-blocks-mid-hill-highway-in-rukum-east"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "blurb": "London and Paris say Washington has failed to provide legal justification for the strikes, as Russia and China also condemn the military action at an emergency Security Council meeting.",
+      "url": "https://kathmandupost.com/world/2026/12/30/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un"
     }
   ]
 }

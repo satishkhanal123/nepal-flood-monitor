@@ -1,35 +1,35 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-31T02:58:28.353953+00:00",
+  "updated_at": "2026-12-31T10:28:16.664354+00:00",
   "items": [
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Sauraha hotels fill up as New Year draws tourists to Chitwan",
+      "blurb": "More than 90 percent of hotel rooms are occupied on New Year’s Eve, a marked turnaround from two decades ago when the resort town struggled to attract visitors.",
+      "url": "https://kathmandupost.com/money/2026/12/31/sauraha-hotels-fill-up-as-new-year-draws-tourists-to-chitwan"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Nepal counts the cost of disasters but overlooks what communities lose",
+      "blurb": "The Rasuwa-Bhotekoshi disaster destroyed more than homes and infrastructure. It left survivors grappling with grief and the loss of cultural heritage and indigenous knowledge—losses Nepal’s disaster assessments largely…",
+      "url": "https://kathmandupost.com/national/2026/12/31/nepal-counts-the-cost-of-disasters-but-overlooks-what-communities-lose"
+    },
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Nepal’s pioneering jungle lodges await a second life",
+      "blurb": "Once the crown jewels of Nepal’s luxury tourism, the lodges inside Chitwan National Park have remained abandoned for more than a decade. A new government’s interest has revived hopes of bringing them back, but…",
+      "url": "https://kathmandupost.com/money/2026/12/31/nepal-s-pioneering-jungle-lodges-await-a-second-life"
+    },
     {
       "tag": "ops",
       "date": "",
       "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
       "blurb": "A government-appointed panel has missed its 90-day deadline to submit a scientific assessment of the August 26 flood in Rasuwa. Its members also disagree over what the disaster should be called.",
       "url": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Chitwan’s hills set to host cross-border New Year ride",
-      "blurb": "Around 250 Royal Enfield enthusiasts from Nepal, India and Bhutan will gather from Thursday for three days of riding, music and community service.",
-      "url": "https://kathmandupost.com/national/2026/12/30/chitwan-s-hills-set-to-host-cross-border-new-year-ride"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Heavy snowfall blocks Mid-Hill Highway in Rukum East",
-      "blurb": "Traffic has been halted along the Rukum-Baglung section since Monday night, leaving vehicles and passengers stranded on both sides of the road.",
-      "url": "https://kathmandupost.com/province-no-5/2026/12/30/heavy-snowfall-blocks-mid-hill-highway-in-rukum-east"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-      "blurb": "London and Paris say Washington has failed to provide legal justification for the strikes, as Russia and China also condemn the military action at an emergency Security Council meeting.",
-      "url": "https://kathmandupost.com/world/2026/12/30/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un"
     }
   ]
 }

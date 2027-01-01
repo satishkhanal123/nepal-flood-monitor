@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2026-12-31T23:35:15.364719+00:00",
+  "updated_at": "2027-01-01T04:02:37.244015+00:00",
   "items": [
+    {
+      "tag": "ops",
+      "date": "",
+      "title": "Opposition to turn up heat on government in winter session",
+      "blurb": "Parties plan to revive unresolved motions on disaster recovery, the cost of living, corruption and the alleged misuse of state power.",
+      "url": "https://kathmandupost.com/politics/2027/01/01/opposition-to-turn-up-heat-on-government-in-winter-session"
+    },
     {
       "tag": "access",
       "date": "",
@@ -37,13 +44,6 @@
       "title": "Nepal’s pioneering jungle lodges await a second life",
       "blurb": "Once the crown jewels of Nepal’s luxury tourism, the lodges inside Chitwan National Park have remained abandoned for more than a decade. A new government’s interest has revived hopes of bringing them back, but…",
       "url": "https://kathmandupost.com/money/2026/12/31/nepal-s-pioneering-jungle-lodges-await-a-second-life"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
-      "blurb": "A government-appointed panel has missed its 90-day deadline to submit a scientific assessment of the August 26 flood in Rasuwa. Its members also disagree over what the disaster should be called.",
-      "url": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster"
     }
   ]
 }

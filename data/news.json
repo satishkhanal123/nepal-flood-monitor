@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2027-01-01T04:02:37.244015+00:00",
+  "updated_at": "2027-01-01T12:47:06.786656+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+      "blurb": "Teams of rescuers had to cross areas of 14-foot-deep snow, slowing access to remote locations, the army ​official said, adding that 13 people were still believed to be trapped ​under the snow.",
+      "url": "https://kathmandupost.com/world/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site"
+    },
     {
       "tag": "ops",
       "date": "",
@@ -23,27 +30,6 @@
       "title": "Domestic tourists drive Chitwan’s New Year hotel rush",
       "blurb": "Occupancy in Sauraha has reached 80 to 90 percent, while hotels in Patihani, Jagatpur and Meghauli are also reporting strong bookings.",
       "url": "https://kathmandupost.com/money/2026/12/31/domestic-tourists-drive-chitwan-s-new-year-hotel-rush"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Sauraha hotels fill up as New Year draws tourists to Chitwan",
-      "blurb": "More than 90 percent of hotel rooms are occupied on New Year’s Eve, a marked turnaround from two decades ago when the resort town struggled to attract visitors.",
-      "url": "https://kathmandupost.com/money/2026/12/31/sauraha-hotels-fill-up-as-new-year-draws-tourists-to-chitwan"
-    },
-    {
-      "tag": "people",
-      "date": "",
-      "title": "Nepal counts the cost of disasters but overlooks what communities lose",
-      "blurb": "The Rasuwa-Bhotekoshi disaster destroyed more than homes and infrastructure. It left survivors grappling with grief and the loss of cultural heritage and indigenous knowledge—losses Nepal’s disaster assessments largely…",
-      "url": "https://kathmandupost.com/national/2026/12/31/nepal-counts-the-cost-of-disasters-but-overlooks-what-communities-lose"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Nepal’s pioneering jungle lodges await a second life",
-      "blurb": "Once the crown jewels of Nepal’s luxury tourism, the lodges inside Chitwan National Park have remained abandoned for more than a decade. A new government’s interest has revived hopes of bringing them back, but…",
-      "url": "https://kathmandupost.com/money/2026/12/31/nepal-s-pioneering-jungle-lodges-await-a-second-life"
     }
   ]
 }

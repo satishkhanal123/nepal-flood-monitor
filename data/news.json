@@ -1,8 +1,29 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2027-01-02T01:41:12.726843+00:00",
+  "updated_at": "2027-01-02T08:30:54.068949+00:00",
   "items": [
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Unravelling the legends of Rato Machhindranath Jatra",
+      "blurb": "From a rain-starved Valley and a determined king to a missing bhoto, the story of Rato Machhindranath is woven with legends as fascinating as the jatra itself.",
+      "url": "https://kathmandupost.com/art-culture/2027/01/02/unravelling-the-legends-of-rato-machhindranath-jatra"
+    },
+    {
+      "tag": "people",
+      "date": "",
+      "title": "Nepal draws record tourists despite a turbulent year",
+      "blurb": "The country welcomed 1.23 million international visitors in 2026, surpassing its pre-pandemic record despite West Asia tensions, Nepal’s elections, and devastating Bhotekoshi-Trishuli flood.",
+      "url": "https://kathmandupost.com/money/2027/01/02/nepal-draws-record-tourists-despite-a-turbulent-year"
+    },
+    {
+      "tag": "sitrep",
+      "date": "",
+      "title": "Flood camp evictions force many children out of school",
+      "blurb": "Repeated relocations and longer journeys to school are making it harder for children to attend classes.",
+      "url": "https://kathmandupost.com/national/2027/01/02/flood-camp-evictions-force-many-children-out-of-school"
+    },
     {
       "tag": "access",
       "date": "",
@@ -16,13 +37,6 @@
       "title": "Opposition to turn up heat on government in winter session",
       "blurb": "Parties plan to revive unresolved motions on disaster recovery, the cost of living, corruption and the alleged misuse of state power.",
       "url": "https://kathmandupost.com/politics/2027/01/01/opposition-to-turn-up-heat-on-government-in-winter-session"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-      "blurb": "At least 28 bodies have been recovered from a remote village cut off by heavy snow, as rescue teams struggle to reach the avalanche-hit area.",
-      "url": "https://kathmandupost.com/world/2026/12/31/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades"
     }
   ]
 }

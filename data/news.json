@@ -1,8 +1,15 @@
 {
   "source": "The Kathmandu Post",
   "source_url": "https://kathmandupost.com/rss",
-  "updated_at": "2027-01-02T08:30:54.068949+00:00",
+  "updated_at": "2027-01-02T15:51:35.428477+00:00",
   "items": [
+    {
+      "tag": "access",
+      "date": "",
+      "title": "Nepal Airlines postpones night flights to Doha and Dubai",
+      "blurb": "Stranded Doha-bound travellers are being put up in hotels as Saturday night services move to Sunday.",
+      "url": "https://kathmandupost.com/national/2027/01/02/nepal-airlines-postpones-night-flights-to-doha-and-dubai"
+    },
     {
       "tag": "sitrep",
       "date": "",
@@ -23,20 +30,6 @@
       "title": "Flood camp evictions force many children out of school",
       "blurb": "Repeated relocations and longer journeys to school are making it harder for children to attend classes.",
       "url": "https://kathmandupost.com/national/2027/01/02/flood-camp-evictions-force-many-children-out-of-school"
-    },
-    {
-      "tag": "access",
-      "date": "",
-      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
-      "blurb": "Teams of rescuers had to cross areas of 14-foot-deep snow, slowing access to remote locations, the army ​official said, adding that 13 people were still believed to be trapped ​under the snow.",
-      "url": "https://kathmandupost.com/world/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site"
-    },
-    {
-      "tag": "ops",
-      "date": "",
-      "title": "Opposition to turn up heat on government in winter session",
-      "blurb": "Parties plan to revive unresolved motions on disaster recovery, the cost of living, corruption and the alleged misuse of state power.",
-      "url": "https://kathmandupost.com/politics/2027/01/01/opposition-to-turn-up-heat-on-government-in-winter-session"
     }
   ]
 }
